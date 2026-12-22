@@ -1,0 +1,4 @@
+*.md text eol=lf
+*.step -text linguist-generated=true
+*.png binary
+*.json linguist-generated=true
